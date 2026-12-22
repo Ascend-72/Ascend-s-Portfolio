@@ -2,8 +2,11 @@
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .gallery-item {
@@ -17,6 +20,7 @@
 .gallery-item img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
 }
@@ -24,20 +28,26 @@
 .gallery-item figcaption {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 14px 16px;
+  gap: 10px;
+  padding: 12px 14px;
 }
 
 .gallery-item figcaption b {
   display: block;
-  font-size: 1rem;
+  font-size: 0.95rem;
   letter-spacing: 0.04em;
 }
 
 .gallery-item figcaption small {
   display: block;
   opacity: 0.7;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
 }
 
 .contact-actions {
