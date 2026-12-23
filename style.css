@@ -1,23 +1,20 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#100809;color:#f7f3f1;font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.topbar{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;position:absolute;z-index:5;top:0;left:0;width:100%;border-bottom:1px solid #ffffff25}.brand{font-family:"Barlow Condensed",sans-serif;font-size:25px;font-weight:900;letter-spacing:2px}.brand span{color:#ff3344;font-size:11px;vertical-align:top;margin-left:3px}.topbar nav{display:flex;align-items:center;gap:34px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase}.topbar nav a{opacity:.82;transition:.2s}.topbar nav a:hover{opacity:1;color:#ff5360}.nav-contact{border:1px solid #ffffff70;padding:11px 15px}.menu-toggle{display:none;background:none;color:white;border:0;font-size:24px}.hero{min-height:100svh;position:relative;display:flex;align-items:center;padding:120px 9vw 90px;background-image:url("assets/ascend-background.webp");background-size:cover;background-position:center 36%;overflow:hidden}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,5,7,.68),rgba(12,5,7,.13) 75%),linear-gradient(0deg,rgba(8,5,6,.7),transparent 32%,rgba(8,5,6,.12))}.hero-content{position:relative;z-index:1;max-width:900px}.eyebrow,.section-kicker{font-size:10px;letter-spacing:2.8px;font-weight:700;color:#e5c9c9}.eyebrow{display:flex;align-items:center;gap:11px}.eyebrow span{width:25px;height:2px;background:#ff3044}.hero h1{font-family:"Barlow Condensed",sans-serif;font-size:clamp(90px,18vw,250px);line-height:.78;letter-spacing:-.055em;margin:28px 0 24px;font-weight:900;text-shadow:0 7px 35px #0008}.hero h1 span,.intro h2 em,.work h2 em,.collabs h2 em,.contact h2 em{color:#ff3447;font-style:normal}.hero-sub{font-size:clamp(10px,1.3vw,14px);letter-spacing:4px;font-weight:700}.hero-link{display:inline-flex;gap:35px;align-items:center;margin-top:36px;padding:15px 19px;border:1px solid #ffffff90;font-size:10px;letter-spacing:1.8px;font-weight:700;transition:.25s}.hero-link:hover{background:#f4eeee;color:#16090b}.hero-link span{font-size:17px}.hero-bottom{position:absolute;bottom:27px;left:6vw;right:6vw;display:flex;justify-content:space-between;font-size:9px;letter-spacing:2px;color:#ffffffb8}.section-wrap{padding:125px 12vw}.intro{display:grid;grid-template-columns:1fr 2.2fr;gap:50px;background:#100809}.intro-copy{max-width:760px}.intro h2,.work h2,.collabs h2,.contact h2{font-family:"Barlow Condensed",sans-serif;font-size:clamp(52px,8vw,105px);line-height:.88;letter-spacing:-2px;margin:0 0 32px}.intro-copy p{max-width:590px;color:#bcb1b1;font-size:15px;line-height:1.9}.intro-copy strong{color:#fff}.work{background:#171011;padding-top:110px;padding-bottom:120px}.work-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:45px}.work h2{margin:18px 0 0}.work-heading>p{font-size:12px;line-height:1.7;color:#a99d9d}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gallery-placeholder{min-height:290px;position:relative;background:linear-gradient(145deg,#35151a,#1b1012 70%);border:1px solid #ffffff17;padding:20px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.gallery-placeholder:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #ff3c4a30;border-radius:50%;right:-90px;top:50px;box-shadow:0 0 0 25px #ff3c4a08,0 0 0 50px #ff3c4a05}.gallery-placeholder>span{font-size:11px;color:#ff6570}.gallery-placeholder div{display:flex;flex-direction:column;gap:5px;z-index:1}.gallery-placeholder b{font-family:"Barlow Condensed";font-size:25px;letter-spacing:1px}.gallery-placeholder small,.gallery-note{font-size:10px;letter-spacing:1.5px;color:#b5a5a5}.gallery-placeholder i{position:absolute;right:20px;bottom:18px;font-style:normal;font-size:25px;color:#ff5260}.gallery-note{margin-top:18px;letter-spacing:.4px}.collabs{padding:120px 12vw;background:#a90e20}.collabs .section-kicker{color:#ffe0e1}.collabs h2{margin:25px 0 55px}.collabs h2 em{color:#22090d}.collab-list{border-top:1px solid #ffffff55}.collab-list>div{display:grid;grid-template-columns:70px 1fr 180px;align-items:center;padding:22px 0;border-bottom:1px solid #ffffff55}.collab-list span,.collab-list small{font-size:10px;letter-spacing:2px}.collab-list strong{font-family:"Barlow Condensed";font-size:30px;letter-spacing:1px}.contact{padding-top:130px;padding-bottom:130px}.contact h2{margin:25px 0}.contact p{color:#bcb1b1;font-size:14px}.contact-link{display:inline-block;margin-top:25px;padding:16px 23px;background:#ed263b;color:white;font-size:10px;letter-spacing:2px;font-weight:700}.edit-note{display:block;margin-top:15px;color:#887c7d;font-size:10px}footer{padding:28px 6vw;border-top:1px solid #ffffff20;display:flex;align-items:center;justify-content:space-between}footer>span,footer>a:last-child{font-size:9px;letter-spacing:1.5px;color:#a99d9d}.menu-toggle{cursor:pointer}@media(max-width:700px){.topbar{height:65px;padding:0 6vw}.topbar nav{display:none;position:absolute;top:65px;left:0;right:0;background:#140a0c;padding:22px 6vw;flex-direction:column;align-items:flex-start;gap:22px}.topbar nav.open{display:flex}.menu-toggle{display:block}.hero{background-position:58% center;padding-left:7vw}.hero-shade{background:linear-gradient(90deg,#0b0507b8,#0b050733),linear-gradient(0deg,#080506aa,transparent 50%)}.hero h1{font-size:clamp(88px,22vw,150px)}.hero-sub{letter-spacing:2px}.hero-bottom{font-size:8px;letter-spacing:1px}.section-wrap,.collabs{padding:85px 7vw}.intro{display:block}.intro-copy{margin-top:35px}.work-heading{display:block}.work-heading>p{margin-top:22px}.gallery{grid-template-columns:1fr}.gallery-placeholder{min-height:230px}.collab-list>div{grid-template-columns:35px 1fr}.collab-list small{grid-column:2;margin-top:4px}footer{padding:25px 6vw;gap:15px;flex-wrap:wrap}footer>span{order:3;width:100%}}
 
-.hero-bg {
+section.hero.hero-bg {
   position: relative;
   min-height: 85vh;
-  background-image: url("RedshooterQUESTION3.jpg");
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(16, 8, 9, 0.25) 0%,
+      rgba(16, 8, 9, 0.55) 65%,
+      rgba(16, 8, 9, 0.92) 100%
+    ),
+    url("RedshooterQUESTION3.png") center / cover no-repeat !important;
 }
 
 .hero-bg .hero-shade {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(16, 8, 9, 0.25) 0%,
-    rgba(16, 8, 9, 0.55) 65%,
-    rgba(16, 8, 9, 0.92) 100%
-  );
+  position: relative;
   z-index: 0;
 }
 
@@ -166,3 +163,4 @@
   flex-wrap: wrap;
   gap: 12px;
 }
+
