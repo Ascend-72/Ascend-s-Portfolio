@@ -24,7 +24,7 @@
   </header>
 
   <main>
-    <section class="hero" id="home">
+    <section class="hero hero-bg" id="home">
       <div class="hero-shade"></div>
       <div class="hero-content">
         <p class="eyebrow"><span></span> ROBLOX GFX ARTIST</p>
@@ -47,23 +47,26 @@
     <section class="work section-wrap" id="work">
       <div class="work-heading">
         <div><div class="section-kicker">02 / SELECTED WORK</div><h2>THE <em>GALLERY</em></h2></div>
-        <p>A selection of visuals, posters<br>and thumbnail designs.</p>
+        <p>Click any render to view it full size.<br>Posters and thumbnail designs.</p>
       </div>
       <div class="gallery">
-        <figure class="gallery-item">
+        <figure class="gallery-item" data-full="completed_fargo.png" data-title="FARGO TRIAL">
           <img src="completed_fargo.png" alt="Fargo Trial — Roblox GFX render by Ascend" loading="lazy">
           <figcaption><span>01</span><div><b>FARGO TRIAL</b><small>Poster / GFX</small></div></figcaption>
         </figure>
-        <figure class="gallery-item">
+        <figure class="gallery-item" data-full="Fight_club_0.png" data-title="FIGHT CLUB 0">
           <img src="Fight_club_0.png" alt="Fight Club 0 — Roblox GFX render by Ascend" loading="lazy">
           <figcaption><span>02</span><div><b>FIGHT CLUB 0</b><small>Thumbnail / GFX</small></div></figcaption>
         </figure>
-        <figure class="gallery-item">
+        <figure class="gallery-item" data-full="heckler.png" data-title="VECTOR">
           <img src="heckler.png" alt="Vector — Roblox GFX render by Ascend" loading="lazy">
           <figcaption><span>03</span><div><b>VECTOR</b><small>Poster / GFX</small></div></figcaption>
         </figure>
       </div>
-      <p class="gallery-note">Selected renders by ASCEND — Fargo Trial, Fight Club 0, and Vector.</p>
+      <div class="gallery-more">
+        <p class="gallery-note">Many more works, WIPs, and posters are posted in my Discord server.</p>
+        <a class="contact-link" href="https://discord.gg/CD3bNr3aEM" target="_blank" rel="noopener noreferrer">CHECK MORE WORKS ON DISCORD ↗</a>
+      </div>
     </section>
 
     <section class="collabs">
@@ -91,6 +94,16 @@
     <span>DESIGNED BY ASCEND · © 2026</span>
     <a href="#home">BACK TO TOP ↑</a>
   </footer>
+
+  <!-- Full-size Lightbox Popup -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="">
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
